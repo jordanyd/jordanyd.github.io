@@ -194,6 +194,16 @@ details[open] .toggle{transform:rotate(45deg)}
 .soon{border:1px dashed var(--rule);border-radius:4px;padding:2rem;max-width:44rem;display:flex;flex-direction:column;gap:.6rem}
 .soon h3{font-size:1.4rem}
 .soon p{color:var(--muted)}
+.notes{display:flex;flex-direction:column;gap:2.75rem;max-width:62rem}
+.notes-lede{font-family:var(--f-display);font-size:1.25rem;line-height:1.5;max-width:44rem}
+.notes-cta{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center}
+.notes-cta a.btn{text-decoration:none;display:inline-block}
+.notes-disclaimer{font-size:.88rem;color:var(--muted);max-width:44rem;border-top:1px solid var(--rule);padding-top:1rem}
+.notes-disclaimer .label{margin-right:.5rem}
+.notes-kinds-head{display:flex;flex-direction:column;gap:.5rem;margin-bottom:1.25rem;max-width:44rem}
+.notes-kinds-head h3{font-size:1.35rem}
+.notes-posts .soon{grid-column:1 / -1;max-width:none}
+.paper .foot .links{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
 
 /* about */
 .about{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:3.5rem;align-items:center}
@@ -518,10 +528,22 @@ footer a{color:var(--on-navy)}
       <span class="label">Insights</span>
       <h2>Notes from the field</h2>
     </div>
-    <div class="soon">
-      <span class="label">Coming soon</span>
-      <h3>Short essays on language, assessment, and AI evaluation</h3>
-      <p>This space will collect reflections on developments across applied linguistics and human–AI interaction.</p>
+    <div class="notes">
+      <div style="display:flex;flex-direction:column;gap:1.25rem">
+        <p class="notes-lede">The purpose of my Substack is to be a collection of my reflections as I navigate my own understanding and work in the age of AI.</p>
+        <div class="notes-cta">
+          <a class="btn" href="https://jordanweide.substack.com/p/notes-from-the-field-an-introduction" target="_blank" rel="noopener">Read the introduction ↗</a>
+          <a href="https://substack.com/@jordanweide" target="_blank" rel="noopener">Follow on Substack ↗</a>
+        </div>
+        <p class="notes-disclaimer"><span class="label">Disclaimer</span> All information and opinions in the essays posted on my Substack and listed below are my own. They do not reflect the views or positions of my current employer or any past employer.</p>
+      </div>
+
+      <div>
+        <div class="notes-kinds-head"><h3>Essays</h3></div>
+        <div class="papers notes-posts">
+          <div class="soon"><span class="label">Coming soon</span><p>Essays will be listed here as they are published, each with a link to the Substack post and the full text to read on this page.</p></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
