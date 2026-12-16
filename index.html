@@ -6,15 +6,28 @@
 <meta name="robots" content="noindex, nofollow, noimageindex">
 <title>Jordan Weide</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Jordan Weide: researcher in applied linguistics, language assessment, and LLM evaluation.">
+<meta name="description" content="Jordan Weide: researcher in applied linguistics, cognitive science, LLM evaluation, and human-AI interaction.">
+<meta name="theme-color" content="#13294B">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jordan Weide">
+<meta property="og:description" content="Applied Linguistics · Cognitive Science · LLM Evals · Human-AI Interaction">
+<meta property="og:url" content="https://jordanyd.github.io/">
+<meta property="og:image" content="https://jordanyd.github.io/assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jordan Weide logo with the tagline Applied Linguistics, Cognitive Science, LLM Evals, Human-AI Interaction">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* Layout: one long scholarly page; fixed navy nav; sections on a single 72rem column, alternating plain and tinted bands. */
 :root{
-  --bg:#F5F7FB; --band:#E9EEF6; --surface:#FFFFFF; --ink:#0F1E36; --muted:#4D5B73;
-  --navy:#13294B; --accent:#3D63C4; --rule:#CCD5E3; --on-navy:#F1F4FA;
+  --bg:#F5F7FB; --band:#E9EEF6; --surface:#FFFFFF; --ink:#0F1E36; --muted:#37445A;
+  --navy:#13294B; --accent:#3D63C4; --rule:#CCD5E3; --on-navy:#F1F4FA; --burgundy:#5B1A2B; --on-burgundy:#F1ECE4;
   --f-display:"Spectral", "Iowan Old Style", Georgia, serif;
   --f-body:"Public Sans", "Helvetica Neue", Arial, sans-serif;
   --f-mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
@@ -43,7 +56,8 @@ p{margin:0}
 /* nav */
 .nav{position:sticky;top:env(safe-area-inset-top, 0px);z-index:20;background:var(--navy);color:var(--on-navy)}
 .nav .wrap{display:flex;align-items:center;gap:1.5rem;min-height:var(--nav-h)}
-.brand{font:500 1.15rem var(--f-display);color:var(--on-navy);text-decoration:none;white-space:nowrap}
+.brand{font:500 1.15rem var(--f-display);color:var(--on-navy);text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;gap:.6rem}
+.brand svg{height:1.75rem;width:auto;flex:none;display:block}
 .nav ul{display:flex;gap:1.1rem;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
 .nav ul::-webkit-scrollbar{display:none}
 .nav ul a{color:var(--on-navy);opacity:.82;text-decoration:none;font-size:.86rem;white-space:nowrap;padding-block:.4rem;display:block}
@@ -225,8 +239,8 @@ details[open] .toggle{transform:rotate(45deg)}
 .email{font:500 1rem var(--f-mono);user-select:all}
 .copy{font:500 .75rem var(--f-mono);background:none;border:1px solid var(--rule);color:var(--ink);border-radius:3px;padding:.25rem .6rem;cursor:pointer}
 .email-hint{font-size:.85rem;color:var(--muted);margin-top:.25rem}
-.li-callout{background:var(--navy);color:var(--on-navy);border-radius:4px;padding:1.25rem 1.5rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;margin-top:1.5rem}
-.li-callout a{color:var(--on-navy);font-weight:600}
+.li-callout{background:var(--burgundy);color:var(--on-burgundy);border-radius:4px;padding:1.25rem 1.5rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;margin-top:1.5rem}
+.li-callout a{color:var(--on-burgundy);font-weight:600}
 @media (max-width:820px){.about{grid-template-columns:1fr;gap:2rem}.portrait{max-width:22rem}}
 
 footer{background:var(--navy);color:var(--on-navy)}
@@ -251,7 +265,7 @@ footer a{color:var(--on-navy)}
 <body>
 <nav class="nav" aria-label="Sections">
   <div class="wrap">
-    <a class="brand" href="#top">Jordan Weide</a>
+    <a class="brand" href="#top" aria-label="Jordan Weide, back to top"><svg viewBox="163 201 474 395" aria-hidden="true" focusable="false"><path d="M221 213H578Q624 213 624 259V463Q624 509 578 509H330L246 584L259 509H221Q175 509 175 463V259Q175 213 221 213Z" fill="#5B1A2B" stroke="currentColor" stroke-width="17" stroke-linejoin="round"/><g fill="currentColor"><rect x="230" y="327" width="34" height="66" rx="17"/><rect x="280" y="299" width="34" height="120" rx="17"/><rect x="382" y="290" width="34" height="140" rx="17"/><rect x="433" y="316" width="34" height="88" rx="17"/></g><rect x="331" y="270" width="35" height="182" rx="17.5" fill="#9CC7E8"/><g fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="5" stroke-dasharray="11 7"><rect x="485" y="323" width="34" height="75" rx="17"/><rect x="537" y="335" width="34" height="52" rx="17"/></g></svg><span>Jordan Weide</span></a>
     <ul>
       <li><a href="#research">Research</a></li>
       <li><a href="#projects">Projects &amp; Publications</a></li>
@@ -268,7 +282,7 @@ footer a{color:var(--on-navy)}
 <header class="hero" id="top">
   <div class="wrap">
     <h1>Jordan Weide</h1>
-    <p class="label hero-tags">Applied Linguistics · LLM Evaluation · Language Assessment</p>
+    <p class="label hero-tags">Applied Linguistics · Cognitive Science · LLM Evals · Human-AI Interaction</p>
     <p class="lede">I am an interdisciplinary researcher working across academia and industry. I believe language has the power to shape and facilitate agency and access in people's lives, and AI reflects that same nature. I study how interactional dynamics shape model behavior, and I bring the validity concerns of language assessment to the evaluation of AI.</p>
   </div>
 </header>
@@ -403,12 +417,12 @@ footer a{color:var(--on-navy)}
         <div class="talk-text">
           <span class="label">Workshop · November 2024</span>
           <h3>Using generative AI for multimodal assessment in the classroom</h3>
-          <p class="where">British Council New Directions East Asia · Bangkok, Thailand · with Dr Sha Liu</p>
+          <p class="where">British Council New Directions East Asia · Bangkok, Thailand · with Dr. Sha Liu</p>
           <p>A hands-on workshop for teachers on the theoretical basis for multimodal assessment, AI tools, and practical exercises. Participants learned to design specifications for multimodal integrated tasks, create interactive tasks, and generate automated feedback on task performance.</p>
         </div>
         <div class="gallery" data-set="bangkok">
-          <button class="g-wide" data-cap="With Dr Sha Liu before the workshop, Bangkok 2024"><img src="assets/img/bangkok-2024-workshop.jpg" alt="Jordan Weide and Sha Liu in front of the workshop title slide" loading="lazy"></button>
-          <button class="g-side" data-cap="Workshop description and leads in the conference programme"><img src="assets/img/bangkok-2024-programme.jpg" alt="Conference programme page describing the workshop" loading="lazy"></button>
+          <button class="g-wide" data-cap="With Dr. Sha Liu before the workshop, Bangkok 2024"><img src="assets/img/bangkok-2024-workshop.jpg" alt="Jordan Weide and Sha Liu in front of the workshop title slide" loading="lazy"></button>
+          <button class="g-side" data-cap="Workshop description and leads in the conference program"><img src="assets/img/bangkok-2024-programme.jpg" alt="Conference program page describing the workshop" loading="lazy"></button>
         </div>
       </article>
 
@@ -424,7 +438,7 @@ footer a{color:var(--on-navy)}
         </div>
         <div class="gallery" data-set="talc">
           <button class="g-wide" data-cap="Presenting the study at TaLC 2024"><img src="assets/img/talc-2024-slide.jpg" alt="Title slide of the Aptis complexity presentation at TaLC 2024" loading="lazy"></button>
-          <button class="g-sm" data-cap="Speaker badge and programme"><img src="assets/img/talc-2024-badge.jpg" alt="TaLC 2024 badge reading Jordan Weide" loading="lazy"></button>
+          <button class="g-sm" data-cap="Speaker badge and program"><img src="assets/img/talc-2024-badge.jpg" alt="TaLC 2024 badge reading Jordan Weide" loading="lazy"></button>
           <button class="g-sm" data-cap="TaLC 2024, Manchester Metropolitan University"><img src="assets/img/talc-2024-hall.jpg" alt="TaLC 2024 welcome slide in a lecture hall" loading="lazy"></button>
         </div>
       </article>
@@ -433,7 +447,7 @@ footer a{color:var(--on-navy)}
         <div class="talk-text">
           <span class="label">Workshop · October 2023</span>
           <h3>Using corpora in language teaching and assessment: Developing English speaking skills</h3>
-          <p class="where">British Council New Directions in Language Assessment · Hanoi, Vietnam · with Dr S. Ren</p>
+          <p class="where">British Council New Directions in Language Assessment · Hanoi, Vietnam · with Dr. S. Ren</p>
           <p>A workshop introducing teachers to corpus tools for building speaking skills and informing classroom assessment, delivered at the conference on the future of English language assessment in learning systems.</p>
         </div>
         <div class="gallery" data-set="hanoi">
